@@ -15,6 +15,11 @@ rules and application status were tracked by hand in spreadsheets and WhatsApp g
 - **Search:** filter drives by branch, minimum package, company, keyword or open deadline, with pagination.
 - **Stats for coordinators:** applications per status and the selection rate for each drive.
 
+## Web interface
+A lightweight single-page app (plain HTML, CSS and JavaScript, no build step) is served by the same Express server.
+- **Students:** register and log in, fill in their profile, browse and search drives, apply with one click (if they are not eligible, the reasons are shown on the card), and follow the status of their applications.
+- **Coordinators:** add companies, post drives, see every applicant with CGPA and branch, move applications through the hiring stages with one-click buttons, and watch live stats and the selection rate.  
+
 ## API
 | Method | Endpoint | Who | Purpose |
 |---|---|---|---|
